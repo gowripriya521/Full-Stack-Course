@@ -11,7 +11,7 @@
 # - Otherwise, add it with count 1.   
 
 x="python programming"
-temp={}
+temp={}     
 for i in x:
     if i in temp:
         temp[i]+=1
