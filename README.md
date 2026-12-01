@@ -1,19 +1,22 @@
 # 🐍 Full Stack Development – Python & Backend Learning Journey
 
-\<p align="center">   \<b>Learn • Practice • Build • Improve\</b> \</p>
+<p align="center">
+  <b>Learn • Practice • Build • Improve</b>
+</p>
 
-\<p align="center">   A practical learning repository for Python Programming, Flask Development, Backend Engineering, CRUD Applications, and AI-powered applications. \</p>
+<p align="center">
+  A practical learning repository for Python Programming, Flask Development, Backend Engineering, CRUD Applications, and AI-powered applications.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-Programming-blue?logo=python](https://img.shields.io/badge/Python-Programming-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/Flask-Backend-black?logo=flask](https://img.shields.io/badge/Flask-Backend-black?logo=flask)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI-Pydantic%20AI-purple](https://img.shields.io/badge/AI-Pydantic%20AI-purple)" />
-&#x20; \<img src="[https://img.shields.io/badge/Google-Gemini-orange?logo=google](https://img.shields.io/badge/Google-Gemini-orange?logo=google)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Learning%20%26%20Development-success](https://img.shields.io/badge/Status-Learning%20%26%20Development-success)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Programming-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Flask-Backend-black?logo=flask" />
+  <img src="https://img.shields.io/badge/AI-Pydantic%20AI-purple" />
+  <img src="https://img.shields.io/badge/Google-Gemini-orange?logo=google" />
+  <img src="https://img.shields.io/badge/Status-Learning-success" />
+</p>
 
 ---
-
 ## 📌 About This Repository
 
 Welcome to my **Full Stack Development Learning Repository!**
@@ -262,8 +265,3 @@ I use this repository to document my learning journey, practice programming conc
 - **GitHub:** [@gowripriya521](https://github.com/gowripriya521)
 - **LinkedIn:** [Gaddam Gowri Priya](https://www.linkedin.com/in/gaddam-gowripriya/)
 
----
-
-\<p align="center">   \<b>Consistency + Practice + Curiosity = Growth 🚀\</b> \</p>
-
-\<p align="center">   ⭐ If you find this repository useful, consider giving it a star! \</p>
