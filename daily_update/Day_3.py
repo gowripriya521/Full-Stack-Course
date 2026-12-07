@@ -1,6 +1,6 @@
 # Question 1: Count the frequency of each character
 # Question: Given a string, count how many times each character appears. Store each character and its count in a dictionary.
-# Given data:
+# Given data:                  
 # text = "python programming"
 # Expected output:
 # {    'p': 2,    'y': 1,    't': 1,    'h': 1,    'o': 2,    'n': 2,    ' ': 1,    'r': 2,    'g': 2,    'a': 1,    'm': 2,    'i': 1}
