@@ -6,7 +6,7 @@
 
 <p align="center">
   A practical learning repository for Python Programming, Flask Development, Backend Engineering, CRUD Applications, and AI-powered applications.
-</p>
+</p>              
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Programming-blue?logo=python" />
