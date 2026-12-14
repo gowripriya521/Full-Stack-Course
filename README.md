@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/AI-Pydantic%20AI-purple" />
   <img src="https://img.shields.io/badge/Google-Gemini-orange?logo=google" />
   <img src="https://img.shields.io/badge/Status-Learning-success" />
-</p>
+</p>  
 
 ---
 ## 📌 About This Repository
