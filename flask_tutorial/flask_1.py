@@ -7,7 +7,7 @@
 
 # @app.route("/get_name/<name>")
 # def user_1(name):
-#     return  f'hi {name}'
+#     return  f'hi {name}'                         
 
 # @app.route("/<int:a>/<int:b>")
 # def addition_1(a,b):

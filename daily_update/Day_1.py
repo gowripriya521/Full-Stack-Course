@@ -15,7 +15,7 @@ for i in range(10):
     else:
         print(data_1(y))
 
-# 1	Find the largest number in a list without using max().
+# 1 Find the largest number in a list without using max().
 stu=[12,45,23,67,34,89,10]
 largest=stu[0]
 for i in stu:
@@ -50,6 +50,7 @@ for i in numbers:
     if i>0:
         total=total+i    
 print("sum of positive numbers:",total)
+
 
 # 5	Separate positive, negative and zero values into three lists.
 numbers = [10, -5, 0, 25, -15, 30, -2, 0]
@@ -114,3 +115,4 @@ if count==len(numbers):
     print("all numbers are positive")
 else:
     print("Not all numbers are positive")
+
