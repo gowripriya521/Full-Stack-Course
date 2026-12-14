@@ -17,12 +17,11 @@ for i in range(10):
 
 # 1	Find the largest number in a list without using max().
 stu=[12,45,23,67,34,89,10]
-s=stu[0]
-e=stu[0]
+largest=stu[0]
 for i in stu:
-    if i>e:
-        e=i
-print("largest number :",e)    
+    if i>largest:
+        largest=i
+print("largest number :",largest)    
 
 # 2	Find the smallest number in a list without using min().
 stu=[90,85,97,95,76,65]
