@@ -4,7 +4,7 @@
   <b>Learn • Practice • Build • Improve</b>
 </p>
                                             
-<p align="center">
+<p align="center"> 
   A practical learning repository for Python Programming, Flask Development, Backend Engineering, CRUD Applications, and AI-powered applications.
 </p>               
 
